@@ -5,10 +5,10 @@
 
 Here are some ideas to get you started:
 -->
-- 🔭 I’m currently studying artificial related class in University.
-- 🌱 I’m currently learning computer algorithm and basic math course.
-- 💬 I'll try to answer things that I've known.
-- 🤔 I’m looking for improving coding skills, mathmatic skills and secondary laguage speaking.
-- 📫 How to reach me: via the email, or have a try with the comment system in my blog.
+- 🔭 I’m currently studying an artificial-related class at the University.
+- 🌱 I’m currently learning computer algorithms and a basic math course.
+- 💬 I'll try to answer things that I know.
+- 🤔 I’m looking to improve coding skills, mathematical skills and secondary language speaking.
+- 📫 How to reach me: via email, or try the comment system on my blog.
 - 😄 Pronouns: he/his
-- ⚡ Fun fact: Watching animate, reading books, writing blogs in spare time.
+- ⚡ Fun fact: Watching anime, reading books and writing blogs in my spare time.
