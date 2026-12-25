@@ -12,3 +12,10 @@ Here are some ideas to get you started:
 - 📫 How to reach me: via email, or try the comment system on my blog.
 - 😄 Pronouns: he/his
 - ⚡ Fun fact: Watching anime, reading books and writing blogs in my spare time.
+
+## License
+
+The original text in this README is available under the [MIT Non-Commercial
+License 1.1 (MITNC-1.1)](LICENSE). Use `LicenseRef-MITNC-1.1` where a custom
+SPDX identifier is required. GitHub marks, third-party badges or icons, and
+linked external content remain under their respective terms.
